@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+# OS and AutoCAD junk
+.DS_Store
+Thumbs.db
+*.bak
+*.dwl
+*.dwl2
+# Report figures: rebuilt by scripts/04_report.py. The cad_*.png screenshots cannot be rebuilt by script.
+report/*
+!report/cad_*.png
+# Exports that depend on a Leapfrog licence
+leapfrog/from_leapfrog/
+leapfrog/comparison.csv
+# Local 5x variant: python scripts/03_build_dxf.py
+cad/Borehole3D_Model_Stratigraphic_VE5.dxf
+# Nothing here is over 25 MB, so the DEM, CAD files and DuckDB database are all tracked.

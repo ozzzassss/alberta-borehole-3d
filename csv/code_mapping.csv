@@ -1,0 +1,97 @@
+Pri_Material,code,Intervals
+?,NO_DATA,1
+anhydrite,EVAPORITE,6
+bedrock,BEDROCK,18
+bentonite,CLAY,1
+boulder,GRAVEL,2
+boulders,GRAVEL,1
+calcite,CARBONATE,1
+clasts,GRAVEL,1
+clay,CLAY,352
+clay and sand,CLAY,3
+clay and silt,CLAY,30
+clayey material,CLAY,1
+clayey sand,SAND,3
+clayey sandstone,SANDSTONE,1
+clayey silt,SILT,2
+clayey till,TILL,1
+claystone,SHALE,12
+coal,BEDROCK,4
+cobble,GRAVEL,2
+concretion,SILTSTONE,1
+diamict,DIAMICTON,8
+diamicton,DIAMICTON,83
+diamicton and clay,DIAMICTON,2
+dolomite,CARBONATE,21
+fill,FILL,55
+fine sand,SAND,7
+fine sand & silt,SAND,1
+fine sandstone,SANDSTONE,1
+gravel,GRAVEL,46
+gravel (?),GRAVEL,1
+gravel and sand,GRAVEL,3
+gravel sand and clay,GRAVEL,1
+gypsum,EVAPORITE,16
+limestone,CARBONATE,9
+limestone and shale,CARBONATE,1
+loam,TOPSOIL,1
+mudstone,SHALE,90
+mudstone & siltstone,SHALE,1
+mudstone and siltstone,SHALE,3
+no data,NO_DATA,2
+no recovery,NO_DATA,59
+no sample,NO_DATA,1
+nodule,SILTSTONE,1
+not indicated,NO_DATA,1
+not logged,NO_DATA,2
+organic,TOPSOIL,1
+organic soil,TOPSOIL,3
+organics,TOPSOIL,1
+overburden,NO_DATA,1
+pebbly sand,SAND,1
+pebbly till,TILL,2
+rocks,GRAVEL,2
+sand,SAND,427
+sand and clay,SAND,7
+sand and diamicton,SAND,2
+sand and gravel,SAND,36
+sand and pebbles,SAND,1
+sand and silt,SAND,13
+sand and till,SAND,4
+sand/gravel,SAND,1
+sandstone,SANDSTONE,55
+sandstone and shale,SANDSTONE,1
+sandstone and siltstone,SANDSTONE,2
+sandy clay,CLAY,9
+sandy loam,TOPSOIL,3
+sandy till,TILL,5
+shale,SHALE,130
+shale and siltstone,SHALE,5
+shale and silty clay,SHALE,1
+shaley clay,CLAY,1
+siderite,SILTSTONE,1
+silt,SILT,242
+silt  and sand,SILT,1
+silt & stones,SILT,1
+silt and clay,SILT,18
+silt and fine sand,SILT,2
+silt and sand,SILT,4
+silt/clay,SILT,1
+siltstone,SILTSTONE,63
+siltstone and shale,SILTSTONE,2
+silty clay,CLAY,4
+silty fine sand,SAND,1
+silty sandy clay,CLAY,1
+silty shale,SHALE,5
+silty till,TILL,9
+stones,GRAVEL,1
+stony till,TILL,1
+till,TILL,1409
+till & silt,TILL,1
+till (?),TILL,4
+till and clay,TILL,2
+till and sand,TILL,5
+till?,TILL,1
+topsoil,TOPSOIL,9
+undetermined,NO_DATA,1
+very fine sand,SAND,1

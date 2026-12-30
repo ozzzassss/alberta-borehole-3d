@@ -1,0 +1,26 @@
+Location ID,Change
+PL01-1,Ground Level swapped between PL01-1 and PL01-2 (each matched the other's DEM elevation)
+PL01-2,Ground Level swapped between PL01-1 and PL01-2 (each matched the other's DEM elevation)
+SA-82-1,Excluded: has a log but no location
+CL99-1,"Dropped 1 interval(s) lying fully inside the layer above, base 3.52 m"
+CL99-1,"Dropped 1 interval(s) lying fully inside the layer above, base 3.63 m"
+CL99-1,"Dropped 1 interval(s) lying fully inside the layer above, base 3.7 m"
+CL99-1,"Dropped 1 interval(s) lying fully inside the layer above, base 52.6 m"
+CL99-1,"Dropped 1 interval(s) lying fully inside the layer above, base 52.87 m"
+CL99-1,"Dropped 1 interval(s) lying fully inside the layer above, base 57.2 m"
+CL99-2,"Dropped 1 interval(s) lying fully inside the layer above, base 17.9 m"
+CL99-2,"Dropped 1 interval(s) lying fully inside the layer above, base 19.37 m"
+CL99-2,"Dropped 1 interval(s) lying fully inside the layer above, base 19.8 m"
+RE97-5A,"Dropped 1 interval(s) lying fully inside the layer above, base 16.3 m"
+RE97-5A,"Dropped 1 interval(s) lying fully inside the layer above, base 16.58 m"
+32,Final Depth 11.89 -> 12.19 m (log is deeper than stated depth)
+CL99-1,Final Depth 86.0 -> 86.10 m (log is deeper than stated depth)
+PR95-1,Final Depth 2.59 -> 8.53 m (log is deeper than stated depth)
+PR95-11,Final Depth 6.04 -> 19.81 m (log is deeper than stated depth)
+PR95-11A,Final Depth 10.03 -> 32.92 m (log is deeper than stated depth)
+PR95-2,Final Depth 1.77 -> 5.79 m (log is deeper than stated depth)
+PR95-3,Final Depth 7.44 -> 24.38 m (log is deeper than stated depth)
+PR95-5,Final Depth 10.03 -> 32.92 m (log is deeper than stated depth)
+PR95-7,Final Depth 13.29 -> 43.59 m (log is deeper than stated depth)
+PR95-8,Final Depth 13.75 -> 45.11 m (log is deeper than stated depth)
+PR95-9,Final Depth 10.03 -> 32.92 m (log is deeper than stated depth)

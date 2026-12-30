@@ -1,0 +1,4 @@
+Model,Nugget,Partial_sill,Total_sill,Practical_range_km,Chosen
+Spherical,11.854,52.885,64.738,20.0,True
+Exponential,10.173,96.615,106.788,59.915,False
+Gaussian,20.529,51.107,71.636,19.426,False

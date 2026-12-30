@@ -1,0 +1,11 @@
+check,severity,raw,clean
+collar_dem_tolerance,WARN,15,13
+missing_elevation,ERROR,0,0
+duplicate_hole_id,ERROR,0,0
+shared_location,WARN,10,10
+from_not_less_than_to,ERROR,1,0
+overlapping_intervals,ERROR,380,0
+gap_in_log,WARN,75,75
+max_depth_exceeds_td,ERROR,11,0
+orphan_interval,ERROR,1,0
+collar_without_log,ERROR,0,0

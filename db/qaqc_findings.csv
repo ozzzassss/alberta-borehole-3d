@@ -1,0 +1,592 @@
+check,severity,hole_id,detail,dataset
+collar_dem_tolerance,WARN,132,"RL 734.0, DEM 723.6",clean
+collar_dem_tolerance,WARN,190,"RL 694.0, DEM 710.3",clean
+collar_dem_tolerance,WARN,BHH02-05,"RL 761.0, DEM 777.4",clean
+collar_dem_tolerance,WARN,HL93-4,"RL 335.0, DEM 374.3",clean
+collar_dem_tolerance,WARN,HL93-6,"RL 330.0, DEM 314.2",clean
+collar_dem_tolerance,WARN,HL93-8,"RL 344.0, DEM 356.6",clean
+collar_dem_tolerance,WARN,PR95-3,"RL 710.0, DEM 724.0",clean
+collar_dem_tolerance,WARN,PR95-5,"RL 442.0, DEM 419.7",clean
+collar_dem_tolerance,WARN,RCA TEST HOLE A,"RL 267.6, DEM 286.4",clean
+collar_dem_tolerance,WARN,RE97-1,"RL 649.0, DEM 662.5",clean
+collar_dem_tolerance,WARN,SA-82-17,"RL 747.0, DEM 758.0",clean
+collar_dem_tolerance,WARN,W98-1,"RL 634.0, DEM 620.4",clean
+collar_dem_tolerance,WARN,W98-7,"RL 665.0, DEM 676.3",clean
+gap_in_log,WARN,BHH02-01,nothing logged 0.70 to 0.91,clean
+gap_in_log,WARN,BHH02-01,nothing logged 14.83 to 16.04,clean
+gap_in_log,WARN,BHH02-01,nothing logged 21.36 to 22.09,clean
+gap_in_log,WARN,BHH02-01,nothing logged 3.02 to 3.66,clean
+gap_in_log,WARN,BHH02-01,nothing logged 5.06 to 5.50,clean
+gap_in_log,WARN,BHH02-01,nothing logged 6.62 to 7.00,clean
+gap_in_log,WARN,BHH02-01,nothing logged 9.48 to 9.82,clean
+gap_in_log,WARN,BHH02-02,nothing logged 3.84 to 3.96,clean
+gap_in_log,WARN,BHH02-02,nothing logged 5.43 to 5.49,clean
+gap_in_log,WARN,BHH02-02,nothing logged 6.95 to 7.01,clean
+gap_in_log,WARN,BHH02-02,nothing logged 8.06 to 8.40,clean
+gap_in_log,WARN,BHH02-03,nothing logged 10.04 to 10.09,clean
+gap_in_log,WARN,BHH02-03,nothing logged 10.29 to 10.43,clean
+gap_in_log,WARN,BHH02-03,nothing logged 2.01 to 2.44,clean
+gap_in_log,WARN,BHH02-03,nothing logged 3.54 to 3.96,clean
+gap_in_log,WARN,BHH02-03,nothing logged 5.29 to 5.49,clean
+gap_in_log,WARN,BHH02-03,nothing logged 9.73 to 9.82,clean
+gap_in_log,WARN,BHH02-04,nothing logged 1.75 to 2.44,clean
+gap_in_log,WARN,BHH02-04,nothing logged 3.18 to 3.96,clean
+gap_in_log,WARN,BHH02-05,nothing logged 11.49 to 11.58,clean
+gap_in_log,WARN,BHH02-05,nothing logged 6.63 to 7.01,clean
+gap_in_log,WARN,BHH02-05,nothing logged 8.48 to 8.53,clean
+gap_in_log,WARN,BHH02-05,nothing logged 9.98 to 10.06,clean
+gap_in_log,WARN,BHH02-06,nothing logged 1.82 to 2.44,clean
+gap_in_log,WARN,BHH02-06,nothing logged 3.75 to 3.96,clean
+gap_in_log,WARN,BHH02-06,nothing logged 5.34 to 5.49,clean
+gap_in_log,WARN,BHH02-06,nothing logged 6.86 to 7.01,clean
+gap_in_log,WARN,BHH02-06,nothing logged 8.41 to 8.46,clean
+gap_in_log,WARN,BHH02-07,nothing logged 0.76 to 0.91,clean
+gap_in_log,WARN,BHH02-07,nothing logged 2.34 to 2.44,clean
+gap_in_log,WARN,BHH02-07,nothing logged 5.11 to 5.49,clean
+gap_in_log,WARN,BHH02-07,nothing logged 6.79 to 6.91,clean
+gap_in_log,WARN,BHH02-08,nothing logged 10.86 to 11.58,clean
+gap_in_log,WARN,BHH02-08,nothing logged 12.45 to 12.68,clean
+gap_in_log,WARN,BHH02-08,nothing logged 26.56 to 26.77,clean
+gap_in_log,WARN,BHH02-08,nothing logged 29.50 to 29.87,clean
+gap_in_log,WARN,BHH02-08,nothing logged 30.78 to 31.30,clean
+gap_in_log,WARN,BHH02-08,nothing logged 6.99 to 7.01,clean
+gap_in_log,WARN,BHH02-08,nothing logged 8.07 to 8.53,clean
+gap_in_log,WARN,BHH02-08,nothing logged 9.33 to 10.05,clean
+gap_in_log,WARN,BHH02-09,nothing logged 3.66 to 3.85,clean
+gap_in_log,WARN,BHH02-10,nothing logged 12.90 to 13.02,clean
+gap_in_log,WARN,BHH02-11,nothing logged 35.09 to 35.70,clean
+gap_in_log,WARN,BHH02-11,nothing logged 41.85 to 42.06,clean
+gap_in_log,WARN,CL99-1,nothing logged 11.27 to 13.10,clean
+gap_in_log,WARN,CL99-1,nothing logged 13.30 to 14.30,clean
+gap_in_log,WARN,CL99-1,nothing logged 15.98 to 16.20,clean
+gap_in_log,WARN,CL99-1,nothing logged 16.86 to 17.70,clean
+gap_in_log,WARN,CL99-1,nothing logged 20.30 to 20.70,clean
+gap_in_log,WARN,CL99-1,nothing logged 23.66 to 23.80,clean
+gap_in_log,WARN,CL99-1,nothing logged 25.45 to 28.00,clean
+gap_in_log,WARN,CL99-1,nothing logged 28.75 to 29.60,clean
+gap_in_log,WARN,CL99-1,nothing logged 31.75 to 32.30,clean
+gap_in_log,WARN,CL99-1,nothing logged 33.85 to 34.10,clean
+gap_in_log,WARN,CL99-1,nothing logged 34.75 to 35.70,clean
+gap_in_log,WARN,CL99-1,nothing logged 37.10 to 37.20,clean
+gap_in_log,WARN,CL99-1,nothing logged 38.34 to 38.70,clean
+gap_in_log,WARN,CL99-1,nothing logged 39.90 to 40.20,clean
+gap_in_log,WARN,CL99-1,nothing logged 41.27 to 43.30,clean
+gap_in_log,WARN,CL99-1,nothing logged 45.28 to 46.30,clean
+gap_in_log,WARN,CL99-1,nothing logged 46.98 to 48.80,clean
+gap_in_log,WARN,CL99-1,nothing logged 5.72 to 7.00,clean
+gap_in_log,WARN,CL99-1,nothing logged 50.11 to 50.90,clean
+gap_in_log,WARN,CL99-1,nothing logged 55.27 to 55.50,clean
+gap_in_log,WARN,CL99-1,nothing logged 64.55 to 64.60,clean
+gap_in_log,WARN,CL99-1,nothing logged 65.15 to 67.70,clean
+gap_in_log,WARN,CL99-1,nothing logged 69.10 to 69.20,clean
+gap_in_log,WARN,CL99-1,nothing logged 7.83 to 8.50,clean
+gap_in_log,WARN,CL99-1,nothing logged 70.75 to 71.00,clean
+gap_in_log,WARN,CL99-1,nothing logged 9.27 to 10.10,clean
+gap_in_log,WARN,CL99-2,nothing logged 22.23 to 22.90,clean
+gap_in_log,WARN,CL99-2,nothing logged 31.40 to 32.60,clean
+gap_in_log,WARN,CL99-2,nothing logged 36.55 to 37.20,clean
+gap_in_log,WARN,CL99-2,nothing logged 6.30 to 6.70,clean
+gap_in_log,WARN,CL99-2,nothing logged 8.45 to 9.80,clean
+shared_location,WARN,P00-2,"2 holes at 604563, 6139914",clean
+shared_location,WARN,P00-2A,"2 holes at 604563, 6139914",clean
+shared_location,WARN,P00-4,"2 holes at 665805, 6149351",clean
+shared_location,WARN,P00-4A,"2 holes at 665805, 6149351",clean
+shared_location,WARN,PR95-11,"2 holes at 450584, 6254188",clean
+shared_location,WARN,PR95-11A,"2 holes at 450584, 6254188",clean
+shared_location,WARN,RE97-5,"2 holes at 468861, 6285911",clean
+shared_location,WARN,RE97-5A,"2 holes at 468861, 6285911",clean
+shared_location,WARN,W98-3,"2 holes at 531721, 6289573",clean
+shared_location,WARN,W98-3A,"2 holes at 531721, 6289573",clean
+collar_dem_tolerance,WARN,132,"RL 734.0, DEM 723.6",raw
+collar_dem_tolerance,WARN,190,"RL 694.0, DEM 710.3",raw
+collar_dem_tolerance,WARN,BHH02-05,"RL 761.0, DEM 777.4",raw
+collar_dem_tolerance,WARN,HL93-4,"RL 335.0, DEM 374.3",raw
+collar_dem_tolerance,WARN,HL93-6,"RL 330.0, DEM 314.2",raw
+collar_dem_tolerance,WARN,HL93-8,"RL 344.0, DEM 356.6",raw
+collar_dem_tolerance,WARN,PL01-1,"RL 567.0, DEM 495.5",raw
+collar_dem_tolerance,WARN,PL01-2,"RL 494.0, DEM 567.8",raw
+collar_dem_tolerance,WARN,PR95-3,"RL 710.0, DEM 724.0",raw
+collar_dem_tolerance,WARN,PR95-5,"RL 442.0, DEM 419.7",raw
+collar_dem_tolerance,WARN,RCA TEST HOLE A,"RL 267.6, DEM 286.4",raw
+collar_dem_tolerance,WARN,RE97-1,"RL 649.0, DEM 662.5",raw
+collar_dem_tolerance,WARN,SA-82-17,"RL 747.0, DEM 758.0",raw
+collar_dem_tolerance,WARN,W98-1,"RL 634.0, DEM 620.4",raw
+collar_dem_tolerance,WARN,W98-7,"RL 665.0, DEM 676.3",raw
+from_not_less_than_to,ERROR,RE97-5A,16.58 to 16.15,raw
+gap_in_log,WARN,BHH02-01,nothing logged 0.70 to 0.91,raw
+gap_in_log,WARN,BHH02-01,nothing logged 14.83 to 16.04,raw
+gap_in_log,WARN,BHH02-01,nothing logged 21.36 to 22.09,raw
+gap_in_log,WARN,BHH02-01,nothing logged 3.02 to 3.66,raw
+gap_in_log,WARN,BHH02-01,nothing logged 5.06 to 5.50,raw
+gap_in_log,WARN,BHH02-01,nothing logged 6.62 to 7.00,raw
+gap_in_log,WARN,BHH02-01,nothing logged 9.48 to 9.82,raw
+gap_in_log,WARN,BHH02-02,nothing logged 3.84 to 3.96,raw
+gap_in_log,WARN,BHH02-02,nothing logged 5.43 to 5.49,raw
+gap_in_log,WARN,BHH02-02,nothing logged 6.95 to 7.01,raw
+gap_in_log,WARN,BHH02-02,nothing logged 8.06 to 8.40,raw
+gap_in_log,WARN,BHH02-03,nothing logged 10.04 to 10.09,raw
+gap_in_log,WARN,BHH02-03,nothing logged 10.29 to 10.43,raw
+gap_in_log,WARN,BHH02-03,nothing logged 2.01 to 2.44,raw
+gap_in_log,WARN,BHH02-03,nothing logged 3.54 to 3.96,raw
+gap_in_log,WARN,BHH02-03,nothing logged 5.29 to 5.49,raw
+gap_in_log,WARN,BHH02-03,nothing logged 9.73 to 9.82,raw
+gap_in_log,WARN,BHH02-04,nothing logged 1.75 to 2.44,raw
+gap_in_log,WARN,BHH02-04,nothing logged 3.18 to 3.96,raw
+gap_in_log,WARN,BHH02-05,nothing logged 11.49 to 11.58,raw
+gap_in_log,WARN,BHH02-05,nothing logged 6.63 to 7.01,raw
+gap_in_log,WARN,BHH02-05,nothing logged 8.48 to 8.53,raw
+gap_in_log,WARN,BHH02-05,nothing logged 9.98 to 10.06,raw
+gap_in_log,WARN,BHH02-06,nothing logged 1.82 to 2.44,raw
+gap_in_log,WARN,BHH02-06,nothing logged 3.75 to 3.96,raw
+gap_in_log,WARN,BHH02-06,nothing logged 5.34 to 5.49,raw
+gap_in_log,WARN,BHH02-06,nothing logged 6.86 to 7.01,raw
+gap_in_log,WARN,BHH02-06,nothing logged 8.41 to 8.46,raw
+gap_in_log,WARN,BHH02-07,nothing logged 0.76 to 0.91,raw
+gap_in_log,WARN,BHH02-07,nothing logged 2.34 to 2.44,raw
+gap_in_log,WARN,BHH02-07,nothing logged 5.11 to 5.49,raw
+gap_in_log,WARN,BHH02-07,nothing logged 6.79 to 6.91,raw
+gap_in_log,WARN,BHH02-08,nothing logged 10.86 to 11.58,raw
+gap_in_log,WARN,BHH02-08,nothing logged 12.45 to 12.68,raw
+gap_in_log,WARN,BHH02-08,nothing logged 26.56 to 26.77,raw
+gap_in_log,WARN,BHH02-08,nothing logged 29.50 to 29.87,raw
+gap_in_log,WARN,BHH02-08,nothing logged 30.78 to 31.30,raw
+gap_in_log,WARN,BHH02-08,nothing logged 6.99 to 7.01,raw
+gap_in_log,WARN,BHH02-08,nothing logged 8.07 to 8.53,raw
+gap_in_log,WARN,BHH02-08,nothing logged 9.33 to 10.05,raw
+gap_in_log,WARN,BHH02-09,nothing logged 3.66 to 3.85,raw
+gap_in_log,WARN,BHH02-10,nothing logged 12.90 to 13.02,raw
+gap_in_log,WARN,BHH02-11,nothing logged 35.09 to 35.70,raw
+gap_in_log,WARN,BHH02-11,nothing logged 41.85 to 42.06,raw
+gap_in_log,WARN,CL99-1,nothing logged 11.27 to 13.10,raw
+gap_in_log,WARN,CL99-1,nothing logged 13.30 to 14.30,raw
+gap_in_log,WARN,CL99-1,nothing logged 15.98 to 16.20,raw
+gap_in_log,WARN,CL99-1,nothing logged 16.86 to 17.70,raw
+gap_in_log,WARN,CL99-1,nothing logged 20.30 to 20.70,raw
+gap_in_log,WARN,CL99-1,nothing logged 23.66 to 23.80,raw
+gap_in_log,WARN,CL99-1,nothing logged 25.45 to 28.00,raw
+gap_in_log,WARN,CL99-1,nothing logged 28.75 to 29.60,raw
+gap_in_log,WARN,CL99-1,nothing logged 31.75 to 32.30,raw
+gap_in_log,WARN,CL99-1,nothing logged 33.85 to 34.10,raw
+gap_in_log,WARN,CL99-1,nothing logged 34.75 to 35.70,raw
+gap_in_log,WARN,CL99-1,nothing logged 37.10 to 37.20,raw
+gap_in_log,WARN,CL99-1,nothing logged 38.34 to 38.70,raw
+gap_in_log,WARN,CL99-1,nothing logged 39.90 to 40.20,raw
+gap_in_log,WARN,CL99-1,nothing logged 41.27 to 43.30,raw
+gap_in_log,WARN,CL99-1,nothing logged 45.28 to 46.30,raw
+gap_in_log,WARN,CL99-1,nothing logged 46.98 to 48.80,raw
+gap_in_log,WARN,CL99-1,nothing logged 5.72 to 7.00,raw
+gap_in_log,WARN,CL99-1,nothing logged 50.11 to 50.90,raw
+gap_in_log,WARN,CL99-1,nothing logged 55.27 to 55.50,raw
+gap_in_log,WARN,CL99-1,nothing logged 64.55 to 64.60,raw
+gap_in_log,WARN,CL99-1,nothing logged 65.15 to 67.70,raw
+gap_in_log,WARN,CL99-1,nothing logged 69.10 to 69.20,raw
+gap_in_log,WARN,CL99-1,nothing logged 7.83 to 8.50,raw
+gap_in_log,WARN,CL99-1,nothing logged 70.75 to 71.00,raw
+gap_in_log,WARN,CL99-1,nothing logged 9.27 to 10.10,raw
+gap_in_log,WARN,CL99-2,nothing logged 22.23 to 22.90,raw
+gap_in_log,WARN,CL99-2,nothing logged 31.40 to 32.60,raw
+gap_in_log,WARN,CL99-2,nothing logged 36.55 to 37.20,raw
+gap_in_log,WARN,CL99-2,nothing logged 6.30 to 6.70,raw
+gap_in_log,WARN,CL99-2,nothing logged 8.45 to 9.80,raw
+max_depth_exceeds_td,ERROR,32,"log 12.19, TD 11.89",raw
+max_depth_exceeds_td,ERROR,CL99-1,"log 86.10, TD 86.00",raw
+max_depth_exceeds_td,ERROR,PR95-1,"log 8.53, TD 2.59",raw
+max_depth_exceeds_td,ERROR,PR95-11,"log 19.81, TD 6.04",raw
+max_depth_exceeds_td,ERROR,PR95-11A,"log 32.92, TD 10.03",raw
+max_depth_exceeds_td,ERROR,PR95-2,"log 5.79, TD 1.77",raw
+max_depth_exceeds_td,ERROR,PR95-3,"log 24.38, TD 7.44",raw
+max_depth_exceeds_td,ERROR,PR95-5,"log 32.92, TD 10.03",raw
+max_depth_exceeds_td,ERROR,PR95-7,"log 43.59, TD 13.29",raw
+max_depth_exceeds_td,ERROR,PR95-8,"log 45.11, TD 13.75",raw
+max_depth_exceeds_td,ERROR,PR95-9,"log 32.92, TD 10.03",raw
+orphan_interval,ERROR,SA-82-1,"8 intervals, no collar",raw
+overlapping_intervals,ERROR,BHH02-01,"starts 4.35, already logged to 4.40",raw
+overlapping_intervals,ERROR,BHH02-02,"starts 11.43, already logged to 11.51",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 0.00, already logged to 0.91",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 0.00, already logged to 0.91",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 17.37, already logged to 19.20",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 20.73, already logged to 22.25",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 22.25, already logged to 23.77",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 22.25, already logged to 23.77",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 22.25, already logged to 23.77",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 22.25, already logged to 23.77",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 23.77, already logged to 25.30",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 25.30, already logged to 26.82",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 25.30, already logged to 26.82",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 25.30, already logged to 26.82",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 26.82, already logged to 28.35",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 26.82, already logged to 28.35",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 26.82, already logged to 28.35",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 26.82, already logged to 28.35",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 26.82, already logged to 28.35",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 28.12, already logged to 28.35",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 3.96, already logged to 5.48",raw
+overlapping_intervals,ERROR,BHH02-11,"starts 7.01, already logged to 8.53",raw
+overlapping_intervals,ERROR,CL99-1,"starts 22.30, already logged to 22.32",raw
+overlapping_intervals,ERROR,CL99-1,"starts 3.40, already logged to 3.50",raw
+overlapping_intervals,ERROR,CL99-1,"starts 3.50, already logged to 4.90",raw
+overlapping_intervals,ERROR,CL99-1,"starts 3.52, already logged to 4.90",raw
+overlapping_intervals,ERROR,CL99-1,"starts 3.63, already logged to 4.90",raw
+overlapping_intervals,ERROR,CL99-1,"starts 52.40, already logged to 52.71",raw
+overlapping_intervals,ERROR,CL99-1,"starts 52.60, already logged to 52.71",raw
+overlapping_intervals,ERROR,CL99-1,"starts 52.71, already logged to 55.27",raw
+overlapping_intervals,ERROR,CL99-1,"starts 55.50, already logged to 56.92",raw
+overlapping_intervals,ERROR,CL99-1,"starts 56.92, already logged to 58.50",raw
+overlapping_intervals,ERROR,CL99-1,"starts 73.80, already logged to 74.32",raw
+overlapping_intervals,ERROR,CL99-1,"starts 76.80, already logged to 77.18",raw
+overlapping_intervals,ERROR,CL99-1,"starts 79.80, already logged to 79.85",raw
+overlapping_intervals,ERROR,CL99-1,"starts 82.90, already logged to 82.95",raw
+overlapping_intervals,ERROR,CL99-2,"starts 0.00, already logged to 1.50",raw
+overlapping_intervals,ERROR,CL99-2,"starts 12.80, already logged to 13.52",raw
+overlapping_intervals,ERROR,CL99-2,"starts 15.80, already logged to 16.53",raw
+overlapping_intervals,ERROR,CL99-2,"starts 16.53, already logged to 18.90",raw
+overlapping_intervals,ERROR,CL99-2,"starts 18.90, already logged to 19.12",raw
+overlapping_intervals,ERROR,CL99-2,"starts 19.12, already logged to 20.70",raw
+overlapping_intervals,ERROR,CL99-2,"starts 19.37, already logged to 20.70",raw
+overlapping_intervals,ERROR,CL99-2,"starts 25.00, already logged to 25.54",raw
+overlapping_intervals,ERROR,CL99-2,"starts 28.00, already logged to 28.25",raw
+overlapping_intervals,ERROR,CL99-2,"starts 30.50, already logged to 30.80",raw
+overlapping_intervals,ERROR,CL99-2,"starts 38.70, already logged to 39.05",raw
+overlapping_intervals,ERROR,CL99-2,"starts 40.20, already logged to 40.35",raw
+overlapping_intervals,ERROR,CL99-2,"starts 44.20, already logged to 44.57",raw
+overlapping_intervals,ERROR,CL99-2,"starts 49.30, already logged to 49.35",raw
+overlapping_intervals,ERROR,HL93-10,"starts 0.00, already logged to 0.76",raw
+overlapping_intervals,ERROR,HL93-10,"starts 0.00, already logged to 0.76",raw
+overlapping_intervals,ERROR,HL93-10,"starts 0.00, already logged to 0.76",raw
+overlapping_intervals,ERROR,HL93-10,"starts 0.00, already logged to 0.76",raw
+overlapping_intervals,ERROR,HL93-10,"starts 0.00, already logged to 0.76",raw
+overlapping_intervals,ERROR,HL93-10,"starts 0.76, already logged to 2.29",raw
+overlapping_intervals,ERROR,HL93-10,"starts 16.00, already logged to 17.53",raw
+overlapping_intervals,ERROR,HL93-10,"starts 16.00, already logged to 17.53",raw
+overlapping_intervals,ERROR,HL93-10,"starts 22.10, already logged to 23.62",raw
+overlapping_intervals,ERROR,HL93-10,"starts 23.62, already logged to 25.15",raw
+overlapping_intervals,ERROR,HL93-10,"starts 23.62, already logged to 25.15",raw
+overlapping_intervals,ERROR,HL93-10,"starts 23.62, already logged to 25.15",raw
+overlapping_intervals,ERROR,HL93-10,"starts 23.62, already logged to 25.15",raw
+overlapping_intervals,ERROR,HL93-10,"starts 23.62, already logged to 25.15",raw
+overlapping_intervals,ERROR,HL93-10,"starts 28.65, already logged to 28.96",raw
+overlapping_intervals,ERROR,HL93-10,"starts 3.81, already logged to 5.33",raw
+overlapping_intervals,ERROR,HL93-10,"starts 5.33, already logged to 6.86",raw
+overlapping_intervals,ERROR,HL93-10,"starts 9.93, already logged to 11.43",raw
+overlapping_intervals,ERROR,HL93-11,"starts 0.00, already logged to 0.76",raw
+overlapping_intervals,ERROR,HL93-11,"starts 0.00, already logged to 0.76",raw
+overlapping_intervals,ERROR,HL93-11,"starts 0.00, already logged to 0.76",raw
+overlapping_intervals,ERROR,HL93-11,"starts 0.76, already logged to 2.29",raw
+overlapping_intervals,ERROR,HL93-11,"starts 0.76, already logged to 2.29",raw
+overlapping_intervals,ERROR,HL93-11,"starts 2.29, already logged to 3.81",raw
+overlapping_intervals,ERROR,HL93-11,"starts 5.33, already logged to 6.89",raw
+overlapping_intervals,ERROR,HL93-11,"starts 6.89, already logged to 7.92",raw
+overlapping_intervals,ERROR,HL93-11,"starts 6.89, already logged to 7.92",raw
+overlapping_intervals,ERROR,HL93-4,"starts 0.00, already logged to 0.76",raw
+overlapping_intervals,ERROR,HL93-4,"starts 11.43, already logged to 11.44",raw
+overlapping_intervals,ERROR,HL93-4,"starts 2.29, already logged to 3.81",raw
+overlapping_intervals,ERROR,HL93-4,"starts 6.86, already logged to 8.38",raw
+overlapping_intervals,ERROR,HL93-4,"starts 9.91, already logged to 11.44",raw
+overlapping_intervals,ERROR,HL93-6,"starts 0.00, already logged to 0.76",raw
+overlapping_intervals,ERROR,HL93-6,"starts 0.00, already logged to 0.76",raw
+overlapping_intervals,ERROR,HL93-6,"starts 0.00, already logged to 0.76",raw
+overlapping_intervals,ERROR,HL93-6,"starts 0.76, already logged to 2.29",raw
+overlapping_intervals,ERROR,HL93-6,"starts 2.29, already logged to 3.81",raw
+overlapping_intervals,ERROR,HL93-6,"starts 2.29, already logged to 3.81",raw
+overlapping_intervals,ERROR,HL93-6,"starts 2.29, already logged to 3.81",raw
+overlapping_intervals,ERROR,HL93-6,"starts 3.81, already logged to 5.33",raw
+overlapping_intervals,ERROR,HL93-6,"starts 5.33, already logged to 6.86",raw
+overlapping_intervals,ERROR,HL93-6,"starts 8.38, already logged to 9.91",raw
+overlapping_intervals,ERROR,HL93-8,"starts 0.00, already logged to 0.76",raw
+overlapping_intervals,ERROR,HL93-8,"starts 0.76, already logged to 2.29",raw
+overlapping_intervals,ERROR,HL93-8,"starts 11.43, already logged to 12.95",raw
+overlapping_intervals,ERROR,HL93-8,"starts 11.43, already logged to 12.95",raw
+overlapping_intervals,ERROR,HL93-8,"starts 16.00, already logged to 17.53",raw
+overlapping_intervals,ERROR,HL93-8,"starts 16.00, already logged to 17.53",raw
+overlapping_intervals,ERROR,HL93-8,"starts 16.00, already logged to 17.53",raw
+overlapping_intervals,ERROR,HL93-8,"starts 17.53, already logged to 19.05",raw
+overlapping_intervals,ERROR,HL93-8,"starts 19.05, already logged to 20.57",raw
+overlapping_intervals,ERROR,HL93-8,"starts 2.29, already logged to 3.81",raw
+overlapping_intervals,ERROR,HL93-8,"starts 20.57, already logged to 22.10",raw
+overlapping_intervals,ERROR,HL93-8,"starts 20.57, already logged to 22.10",raw
+overlapping_intervals,ERROR,HL93-8,"starts 20.57, already logged to 22.10",raw
+overlapping_intervals,ERROR,HL93-8,"starts 25.90, already logged to 28.04",raw
+overlapping_intervals,ERROR,HL93-8,"starts 8.38, already logged to 9.91",raw
+overlapping_intervals,ERROR,HL93-8,"starts 9.91, already logged to 11.43",raw
+overlapping_intervals,ERROR,HL93-9,"starts 0.00, already logged to 0.91",raw
+overlapping_intervals,ERROR,HL93-9,"starts 0.00, already logged to 0.91",raw
+overlapping_intervals,ERROR,HL93-9,"starts 0.00, already logged to 0.91",raw
+overlapping_intervals,ERROR,HL93-9,"starts 0.91, already logged to 2.44",raw
+overlapping_intervals,ERROR,HL93-9,"starts 0.91, already logged to 2.44",raw
+overlapping_intervals,ERROR,HL93-9,"starts 2.44, already logged to 3.96",raw
+overlapping_intervals,ERROR,PR95-1,"starts 0.00, already logged to 1.22",raw
+overlapping_intervals,ERROR,PR95-1,"starts 0.00, already logged to 1.22",raw
+overlapping_intervals,ERROR,PR95-1,"starts 0.00, already logged to 1.22",raw
+overlapping_intervals,ERROR,PR95-1,"starts 0.00, already logged to 1.22",raw
+overlapping_intervals,ERROR,PR95-1,"starts 0.00, already logged to 1.22",raw
+overlapping_intervals,ERROR,PR95-1,"starts 1.22, already logged to 2.44",raw
+overlapping_intervals,ERROR,PR95-1,"starts 2.44, already logged to 3.96",raw
+overlapping_intervals,ERROR,PR95-1,"starts 2.44, already logged to 3.96",raw
+overlapping_intervals,ERROR,PR95-1,"starts 2.44, already logged to 3.96",raw
+overlapping_intervals,ERROR,PR95-1,"starts 3.96, already logged to 5.49",raw
+overlapping_intervals,ERROR,PR95-1,"starts 5.49, already logged to 6.10",raw
+overlapping_intervals,ERROR,PR95-1,"starts 7.16, already logged to 8.53",raw
+overlapping_intervals,ERROR,PR95-1,"starts 7.16, already logged to 8.53",raw
+overlapping_intervals,ERROR,PR95-11,"starts 10.06, already logged to 11.58",raw
+overlapping_intervals,ERROR,PR95-11,"starts 11.58, already logged to 13.11",raw
+overlapping_intervals,ERROR,PR95-11,"starts 11.58, already logged to 13.11",raw
+overlapping_intervals,ERROR,PR95-11,"starts 17.68, already logged to 19.20",raw
+overlapping_intervals,ERROR,PR95-11,"starts 17.68, already logged to 19.20",raw
+overlapping_intervals,ERROR,PR95-11,"starts 17.68, already logged to 19.20",raw
+overlapping_intervals,ERROR,PR95-11,"starts 17.68, already logged to 19.20",raw
+overlapping_intervals,ERROR,PR95-11,"starts 17.68, already logged to 19.20",raw
+overlapping_intervals,ERROR,PR95-11,"starts 17.68, already logged to 19.20",raw
+overlapping_intervals,ERROR,PR95-11,"starts 2.44, already logged to 3.96",raw
+overlapping_intervals,ERROR,PR95-11,"starts 8.53, already logged to 10.06",raw
+overlapping_intervals,ERROR,PR95-11,"starts 8.53, already logged to 10.06",raw
+overlapping_intervals,ERROR,PR95-11A,"starts 17.68, already logged to 19.20",raw
+overlapping_intervals,ERROR,PR95-11A,"starts 17.68, already logged to 19.20",raw
+overlapping_intervals,ERROR,PR95-11A,"starts 17.68, already logged to 19.20",raw
+overlapping_intervals,ERROR,PR95-11A,"starts 17.68, already logged to 19.20",raw
+overlapping_intervals,ERROR,PR95-11A,"starts 17.68, already logged to 19.20",raw
+overlapping_intervals,ERROR,PR95-11A,"starts 22.25, already logged to 23.77",raw
+overlapping_intervals,ERROR,PR95-11A,"starts 22.25, already logged to 23.77",raw
+overlapping_intervals,ERROR,PR95-11A,"starts 22.25, already logged to 23.77",raw
+overlapping_intervals,ERROR,PR95-2,"starts 0.00, already logged to 1.07",raw
+overlapping_intervals,ERROR,PR95-2,"starts 0.00, already logged to 1.07",raw
+overlapping_intervals,ERROR,PR95-2,"starts 1.07, already logged to 2.44",raw
+overlapping_intervals,ERROR,PR95-2,"starts 3.96, already logged to 5.49",raw
+overlapping_intervals,ERROR,PR95-2,"starts 3.96, already logged to 5.49",raw
+overlapping_intervals,ERROR,PR95-2,"starts 3.96, already logged to 5.49",raw
+overlapping_intervals,ERROR,PR95-2,"starts 3.96, already logged to 5.49",raw
+overlapping_intervals,ERROR,PR95-2,"starts 5.49, already logged to 5.79",raw
+overlapping_intervals,ERROR,PR95-3,"starts 0.00, already logged to 1.22",raw
+overlapping_intervals,ERROR,PR95-3,"starts 0.00, already logged to 1.22",raw
+overlapping_intervals,ERROR,PR95-3,"starts 0.00, already logged to 1.22",raw
+overlapping_intervals,ERROR,PR95-3,"starts 1.22, already logged to 2.59",raw
+overlapping_intervals,ERROR,PR95-3,"starts 11.58, already logged to 13.11",raw
+overlapping_intervals,ERROR,PR95-3,"starts 14.63, already logged to 16.15",raw
+overlapping_intervals,ERROR,PR95-3,"starts 14.63, already logged to 16.15",raw
+overlapping_intervals,ERROR,PR95-3,"starts 14.63, already logged to 16.15",raw
+overlapping_intervals,ERROR,PR95-3,"starts 16.15, already logged to 17.68",raw
+overlapping_intervals,ERROR,PR95-3,"starts 16.15, already logged to 17.68",raw
+overlapping_intervals,ERROR,PR95-3,"starts 16.15, already logged to 17.68",raw
+overlapping_intervals,ERROR,PR95-3,"starts 19.51, already logged to 20.73",raw
+overlapping_intervals,ERROR,PR95-3,"starts 20.73, already logged to 22.25",raw
+overlapping_intervals,ERROR,PR95-3,"starts 22.25, already logged to 23.16",raw
+overlapping_intervals,ERROR,PR95-3,"starts 23.77, already logged to 24.38",raw
+overlapping_intervals,ERROR,PR95-3,"starts 3.96, already logged to 5.49",raw
+overlapping_intervals,ERROR,PR95-3,"starts 5.49, already logged to 7.01",raw
+overlapping_intervals,ERROR,PR95-5,"starts 10.06, already logged to 11.58",raw
+overlapping_intervals,ERROR,PR95-5,"starts 10.06, already logged to 11.58",raw
+overlapping_intervals,ERROR,PR95-5,"starts 10.06, already logged to 11.58",raw
+overlapping_intervals,ERROR,PR95-5,"starts 10.06, already logged to 11.58",raw
+overlapping_intervals,ERROR,PR95-5,"starts 11.58, already logged to 13.11",raw
+overlapping_intervals,ERROR,PR95-5,"starts 14.63, already logged to 16.15",raw
+overlapping_intervals,ERROR,PR95-5,"starts 14.63, already logged to 16.15",raw
+overlapping_intervals,ERROR,PR95-5,"starts 17.68, already logged to 19.20",raw
+overlapping_intervals,ERROR,PR95-5,"starts 19.20, already logged to 20.73",raw
+overlapping_intervals,ERROR,PR95-5,"starts 22.25, already logged to 23.77",raw
+overlapping_intervals,ERROR,PR95-5,"starts 22.25, already logged to 23.77",raw
+overlapping_intervals,ERROR,PR95-5,"starts 22.25, already logged to 23.77",raw
+overlapping_intervals,ERROR,PR95-5,"starts 23.77, already logged to 25.30",raw
+overlapping_intervals,ERROR,PR95-5,"starts 25.30, already logged to 26.82",raw
+overlapping_intervals,ERROR,PR95-5,"starts 25.30, already logged to 26.82",raw
+overlapping_intervals,ERROR,PR95-5,"starts 26.82, already logged to 28.35",raw
+overlapping_intervals,ERROR,PR95-5,"starts 26.82, already logged to 28.35",raw
+overlapping_intervals,ERROR,PR95-5,"starts 26.82, already logged to 28.35",raw
+overlapping_intervals,ERROR,PR95-5,"starts 29.87, already logged to 31.39",raw
+overlapping_intervals,ERROR,PR95-5,"starts 29.87, already logged to 31.39",raw
+overlapping_intervals,ERROR,PR95-5,"starts 29.87, already logged to 31.39",raw
+overlapping_intervals,ERROR,PR95-5,"starts 29.87, already logged to 31.39",raw
+overlapping_intervals,ERROR,PR95-5,"starts 31.39, already logged to 32.92",raw
+overlapping_intervals,ERROR,PR95-5,"starts 7.01, already logged to 8.53",raw
+overlapping_intervals,ERROR,PR95-5,"starts 7.01, already logged to 8.53",raw
+overlapping_intervals,ERROR,PR95-5,"starts 8.53, already logged to 10.06",raw
+overlapping_intervals,ERROR,PR95-5,"starts 8.53, already logged to 10.06",raw
+overlapping_intervals,ERROR,PR95-5,"starts 8.53, already logged to 10.06",raw
+overlapping_intervals,ERROR,PR95-5,"starts 8.53, already logged to 10.06",raw
+overlapping_intervals,ERROR,PR95-5,"starts 8.53, already logged to 10.06",raw
+overlapping_intervals,ERROR,PR95-5,"starts 8.53, already logged to 10.06",raw
+overlapping_intervals,ERROR,PR95-7,"starts 10.06, already logged to 11.58",raw
+overlapping_intervals,ERROR,PR95-7,"starts 10.06, already logged to 11.58",raw
+overlapping_intervals,ERROR,PR95-7,"starts 10.06, already logged to 11.58",raw
+overlapping_intervals,ERROR,PR95-7,"starts 14.63, already logged to 16.15",raw
+overlapping_intervals,ERROR,PR95-7,"starts 14.63, already logged to 16.15",raw
+overlapping_intervals,ERROR,PR95-7,"starts 16.15, already logged to 17.68",raw
+overlapping_intervals,ERROR,PR95-7,"starts 16.15, already logged to 17.68",raw
+overlapping_intervals,ERROR,PR95-7,"starts 17.68, already logged to 19.20",raw
+overlapping_intervals,ERROR,PR95-7,"starts 17.68, already logged to 19.20",raw
+overlapping_intervals,ERROR,PR95-7,"starts 17.68, already logged to 19.20",raw
+overlapping_intervals,ERROR,PR95-7,"starts 2.44, already logged to 3.96",raw
+overlapping_intervals,ERROR,PR95-7,"starts 2.44, already logged to 3.96",raw
+overlapping_intervals,ERROR,PR95-7,"starts 20.73, already logged to 22.25",raw
+overlapping_intervals,ERROR,PR95-7,"starts 20.73, already logged to 22.25",raw
+overlapping_intervals,ERROR,PR95-7,"starts 22.25, already logged to 23.77",raw
+overlapping_intervals,ERROR,PR95-7,"starts 22.25, already logged to 23.77",raw
+overlapping_intervals,ERROR,PR95-7,"starts 22.25, already logged to 23.77",raw
+overlapping_intervals,ERROR,PR95-7,"starts 23.77, already logged to 25.30",raw
+overlapping_intervals,ERROR,PR95-7,"starts 23.77, already logged to 25.30",raw
+overlapping_intervals,ERROR,PR95-7,"starts 25.30, already logged to 26.82",raw
+overlapping_intervals,ERROR,PR95-7,"starts 25.30, already logged to 26.82",raw
+overlapping_intervals,ERROR,PR95-7,"starts 25.30, already logged to 26.82",raw
+overlapping_intervals,ERROR,PR95-7,"starts 25.30, already logged to 26.82",raw
+overlapping_intervals,ERROR,PR95-7,"starts 25.30, already logged to 26.82",raw
+overlapping_intervals,ERROR,PR95-7,"starts 25.30, already logged to 26.82",raw
+overlapping_intervals,ERROR,PR95-7,"starts 3.96, already logged to 5.47",raw
+overlapping_intervals,ERROR,PR95-7,"starts 5.47, already logged to 7.01",raw
+overlapping_intervals,ERROR,PR95-7,"starts 5.47, already logged to 7.01",raw
+overlapping_intervals,ERROR,PR95-7,"starts 7.01, already logged to 8.53",raw
+overlapping_intervals,ERROR,PR95-7,"starts 7.01, already logged to 8.53",raw
+overlapping_intervals,ERROR,PR95-7,"starts 8.53, already logged to 10.06",raw
+overlapping_intervals,ERROR,PR95-8,"starts 0.00, already logged to 1.22",raw
+overlapping_intervals,ERROR,PR95-8,"starts 0.00, already logged to 1.22",raw
+overlapping_intervals,ERROR,PR95-8,"starts 0.00, already logged to 1.22",raw
+overlapping_intervals,ERROR,PR95-8,"starts 1.22, already logged to 2.44",raw
+overlapping_intervals,ERROR,PR95-8,"starts 1.22, already logged to 2.44",raw
+overlapping_intervals,ERROR,PR95-8,"starts 13.11, already logged to 14.63",raw
+overlapping_intervals,ERROR,PR95-8,"starts 13.11, already logged to 14.63",raw
+overlapping_intervals,ERROR,PR95-8,"starts 14.63, already logged to 16.15",raw
+overlapping_intervals,ERROR,PR95-8,"starts 19.51, already logged to 20.73",raw
+overlapping_intervals,ERROR,PR95-8,"starts 2.44, already logged to 3.96",raw
+overlapping_intervals,ERROR,PR95-8,"starts 2.44, already logged to 3.96",raw
+overlapping_intervals,ERROR,PR95-8,"starts 2.44, already logged to 3.96",raw
+overlapping_intervals,ERROR,PR95-8,"starts 34.44, already logged to 35.97",raw
+overlapping_intervals,ERROR,PR95-8,"starts 35.97, already logged to 37.49",raw
+overlapping_intervals,ERROR,PR95-8,"starts 35.97, already logged to 37.49",raw
+overlapping_intervals,ERROR,PR95-8,"starts 37.49, already logged to 39.01",raw
+overlapping_intervals,ERROR,PR95-8,"starts 37.49, already logged to 39.01",raw
+overlapping_intervals,ERROR,PR95-8,"starts 37.49, already logged to 39.01",raw
+overlapping_intervals,ERROR,PR95-8,"starts 39.01, already logged to 40.54",raw
+overlapping_intervals,ERROR,PR95-8,"starts 39.01, already logged to 40.54",raw
+overlapping_intervals,ERROR,PR95-8,"starts 39.01, already logged to 40.54",raw
+overlapping_intervals,ERROR,PR95-8,"starts 39.01, already logged to 40.54",raw
+overlapping_intervals,ERROR,PR95-8,"starts 39.01, already logged to 40.54",raw
+overlapping_intervals,ERROR,PR95-8,"starts 40.54, already logged to 42.06",raw
+overlapping_intervals,ERROR,PR95-8,"starts 40.54, already logged to 42.06",raw
+overlapping_intervals,ERROR,PR95-8,"starts 42.06, already logged to 43.59",raw
+overlapping_intervals,ERROR,PR95-8,"starts 42.06, already logged to 43.59",raw
+overlapping_intervals,ERROR,PR95-9,"starts 0.61, already logged to 1.22",raw
+overlapping_intervals,ERROR,PR95-9,"starts 0.61, already logged to 1.22",raw
+overlapping_intervals,ERROR,PR95-9,"starts 2.44, already logged to 3.96",raw
+overlapping_intervals,ERROR,PR95-9,"starts 7.01, already logged to 8.53",raw
+overlapping_intervals,ERROR,RE97-5A,"starts 16.15, already logged to 16.58",raw
+overlapping_intervals,ERROR,RE97-5A,"starts 16.30, already logged to 16.58",raw
+overlapping_intervals,ERROR,RE97-5A,"starts 16.58, already logged to 17.28",raw
+overlapping_intervals,ERROR,W98-1,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-1,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-1,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-1,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-1,"starts 0.90, already logged to 2.40",raw
+overlapping_intervals,ERROR,W98-1,"starts 0.90, already logged to 2.40",raw
+overlapping_intervals,ERROR,W98-1,"starts 0.90, already logged to 2.40",raw
+overlapping_intervals,ERROR,W98-1,"starts 10.10, already logged to 11.60",raw
+overlapping_intervals,ERROR,W98-1,"starts 13.10, already logged to 14.60",raw
+overlapping_intervals,ERROR,W98-1,"starts 13.10, already logged to 14.60",raw
+overlapping_intervals,ERROR,W98-1,"starts 13.10, already logged to 14.60",raw
+overlapping_intervals,ERROR,W98-1,"starts 13.10, already logged to 14.60",raw
+overlapping_intervals,ERROR,W98-1,"starts 14.60, already logged to 16.20",raw
+overlapping_intervals,ERROR,W98-1,"starts 17.70, already logged to 19.20",raw
+overlapping_intervals,ERROR,W98-1,"starts 2.40, already logged to 4.00",raw
+overlapping_intervals,ERROR,W98-1,"starts 2.40, already logged to 4.00",raw
+overlapping_intervals,ERROR,W98-1,"starts 20.70, already logged to 22.30",raw
+overlapping_intervals,ERROR,W98-1,"starts 20.70, already logged to 22.30",raw
+overlapping_intervals,ERROR,W98-2,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-2,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-2,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-2,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-2,"starts 0.90, already logged to 2.40",raw
+overlapping_intervals,ERROR,W98-2,"starts 0.90, already logged to 2.40",raw
+overlapping_intervals,ERROR,W98-2,"starts 0.90, already logged to 2.40",raw
+overlapping_intervals,ERROR,W98-2,"starts 2.40, already logged to 4.00",raw
+overlapping_intervals,ERROR,W98-2,"starts 29.90, already logged to 31.40",raw
+overlapping_intervals,ERROR,W98-2,"starts 7.00, already logged to 8.50",raw
+overlapping_intervals,ERROR,W98-3,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-3,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-3,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-3,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-3,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-3,"starts 11.60, already logged to 13.10",raw
+overlapping_intervals,ERROR,W98-3,"starts 11.60, already logged to 13.10",raw
+overlapping_intervals,ERROR,W98-3,"starts 13.10, already logged to 14.60",raw
+overlapping_intervals,ERROR,W98-3,"starts 13.10, already logged to 14.60",raw
+overlapping_intervals,ERROR,W98-3,"starts 14.60, already logged to 16.20",raw
+overlapping_intervals,ERROR,W98-3,"starts 16.20, already logged to 17.70",raw
+overlapping_intervals,ERROR,W98-3,"starts 17.70, already logged to 19.20",raw
+overlapping_intervals,ERROR,W98-3,"starts 17.70, already logged to 19.20",raw
+overlapping_intervals,ERROR,W98-3,"starts 17.70, already logged to 19.20",raw
+overlapping_intervals,ERROR,W98-3,"starts 19.20, already logged to 20.70",raw
+overlapping_intervals,ERROR,W98-3,"starts 2.40, already logged to 4.00",raw
+overlapping_intervals,ERROR,W98-3,"starts 20.70, already logged to 22.30",raw
+overlapping_intervals,ERROR,W98-3,"starts 20.70, already logged to 22.30",raw
+overlapping_intervals,ERROR,W98-3,"starts 20.70, already logged to 22.30",raw
+overlapping_intervals,ERROR,W98-3,"starts 22.30, already logged to 23.80",raw
+overlapping_intervals,ERROR,W98-3,"starts 22.30, already logged to 23.80",raw
+overlapping_intervals,ERROR,W98-3,"starts 22.30, already logged to 23.80",raw
+overlapping_intervals,ERROR,W98-3,"starts 22.30, already logged to 23.80",raw
+overlapping_intervals,ERROR,W98-3,"starts 4.00, already logged to 5.50",raw
+overlapping_intervals,ERROR,W98-3,"starts 4.00, already logged to 5.50",raw
+overlapping_intervals,ERROR,W98-3,"starts 7.00, already logged to 8.50",raw
+overlapping_intervals,ERROR,W98-3,"starts 8.50, already logged to 10.10",raw
+overlapping_intervals,ERROR,W98-3A,"starts 25.30, already logged to 26.80",raw
+overlapping_intervals,ERROR,W98-3A,"starts 25.30, already logged to 26.80",raw
+overlapping_intervals,ERROR,W98-3A,"starts 25.30, already logged to 26.80",raw
+overlapping_intervals,ERROR,W98-3A,"starts 25.30, already logged to 26.80",raw
+overlapping_intervals,ERROR,W98-3A,"starts 25.30, already logged to 26.80",raw
+overlapping_intervals,ERROR,W98-3A,"starts 25.30, already logged to 26.80",raw
+overlapping_intervals,ERROR,W98-3A,"starts 25.30, already logged to 26.80",raw
+overlapping_intervals,ERROR,W98-3A,"starts 25.30, already logged to 26.80",raw
+overlapping_intervals,ERROR,W98-3A,"starts 25.30, already logged to 26.80",raw
+overlapping_intervals,ERROR,W98-3A,"starts 25.30, already logged to 26.80",raw
+overlapping_intervals,ERROR,W98-3A,"starts 29.90, already logged to 31.40",raw
+overlapping_intervals,ERROR,W98-4,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-4,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-4,"starts 13.10, already logged to 14.60",raw
+overlapping_intervals,ERROR,W98-4,"starts 13.10, already logged to 14.60",raw
+overlapping_intervals,ERROR,W98-4,"starts 16.20, already logged to 17.70",raw
+overlapping_intervals,ERROR,W98-4,"starts 2.40, already logged to 4.00",raw
+overlapping_intervals,ERROR,W98-4,"starts 22.30, already logged to 23.80",raw
+overlapping_intervals,ERROR,W98-4,"starts 28.40, already logged to 29.90",raw
+overlapping_intervals,ERROR,W98-4,"starts 29.90, already logged to 31.40",raw
+overlapping_intervals,ERROR,W98-4,"starts 29.90, already logged to 31.40",raw
+overlapping_intervals,ERROR,W98-4,"starts 29.90, already logged to 31.40",raw
+overlapping_intervals,ERROR,W98-4,"starts 29.90, already logged to 31.40",raw
+overlapping_intervals,ERROR,W98-4,"starts 31.40, already logged to 32.90",raw
+overlapping_intervals,ERROR,W98-4,"starts 31.40, already logged to 32.90",raw
+overlapping_intervals,ERROR,W98-4,"starts 32.90, already logged to 34.40",raw
+overlapping_intervals,ERROR,W98-4,"starts 4.00, already logged to 5.50",raw
+overlapping_intervals,ERROR,W98-4,"starts 4.00, already logged to 5.50",raw
+overlapping_intervals,ERROR,W98-4,"starts 4.00, already logged to 5.50",raw
+overlapping_intervals,ERROR,W98-5,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-5,"starts 0.00, already logged to 0.90",raw
+overlapping_intervals,ERROR,W98-5,"starts 0.90, already logged to 2.40",raw
+overlapping_intervals,ERROR,W98-5,"starts 10.10, already logged to 11.60",raw
+overlapping_intervals,ERROR,W98-5,"starts 11.60, already logged to 13.10",raw
+overlapping_intervals,ERROR,W98-5,"starts 13.10, already logged to 14.60",raw
+overlapping_intervals,ERROR,W98-5,"starts 16.20, already logged to 17.70",raw
+overlapping_intervals,ERROR,W98-5,"starts 16.20, already logged to 17.70",raw
+overlapping_intervals,ERROR,W98-5,"starts 17.70, already logged to 19.20",raw
+overlapping_intervals,ERROR,W98-5,"starts 17.70, already logged to 19.20",raw
+overlapping_intervals,ERROR,W98-5,"starts 17.70, already logged to 19.20",raw
+overlapping_intervals,ERROR,W98-5,"starts 22.30, already logged to 23.80",raw
+overlapping_intervals,ERROR,W98-5,"starts 25.30, already logged to 26.80",raw
+overlapping_intervals,ERROR,W98-5,"starts 26.80, already logged to 28.40",raw
+overlapping_intervals,ERROR,W98-5,"starts 26.80, already logged to 28.40",raw
+overlapping_intervals,ERROR,W98-5,"starts 28.40, already logged to 29.90",raw
+overlapping_intervals,ERROR,W98-5,"starts 29.90, already logged to 31.40",raw
+overlapping_intervals,ERROR,W98-5,"starts 29.90, already logged to 31.40",raw
+overlapping_intervals,ERROR,W98-5,"starts 31.40, already logged to 32.90",raw
+overlapping_intervals,ERROR,W98-5,"starts 31.40, already logged to 32.90",raw
+overlapping_intervals,ERROR,W98-5,"starts 31.40, already logged to 32.90",raw
+overlapping_intervals,ERROR,W98-5,"starts 31.40, already logged to 32.90",raw
+overlapping_intervals,ERROR,W98-5,"starts 4.00, already logged to 5.50",raw
+overlapping_intervals,ERROR,W98-5,"starts 4.00, already logged to 5.50",raw
+overlapping_intervals,ERROR,W98-5,"starts 4.00, already logged to 5.50",raw
+overlapping_intervals,ERROR,W98-5,"starts 5.50, already logged to 7.00",raw
+overlapping_intervals,ERROR,W98-5,"starts 8.50, already logged to 10.10",raw
+overlapping_intervals,ERROR,W98-5,"starts 8.50, already logged to 10.10",raw
+shared_location,WARN,P00-2,"2 holes at 604563, 6139914",raw
+shared_location,WARN,P00-2A,"2 holes at 604563, 6139914",raw
+shared_location,WARN,P00-4,"2 holes at 665805, 6149351",raw
+shared_location,WARN,P00-4A,"2 holes at 665805, 6149351",raw
+shared_location,WARN,PR95-11,"2 holes at 450584, 6254188",raw
+shared_location,WARN,PR95-11A,"2 holes at 450584, 6254188",raw
+shared_location,WARN,RE97-5,"2 holes at 468861, 6285911",raw
+shared_location,WARN,RE97-5A,"2 holes at 468861, 6285911",raw
+shared_location,WARN,W98-3,"2 holes at 531721, 6289573",raw
+shared_location,WARN,W98-3A,"2 holes at 531721, 6289573",raw

@@ -1,0 +1,6 @@
+Method,Holes,RMSE_m,MAE_m,Bias_m,R2,RMSE_all_holes_m,Std_error_ratio
+"Kriging, spherical",134,4.362,2.932,0.015,0.545,4.59,1.035
+"Kriging, exponential",134,4.362,2.922,0.015,0.545,4.566,1.049
+"Kriging, gaussian",134,4.5,3.194,-0.029,0.516,4.76,1.003
+Linear TIN,134,5.05,3.329,-0.065,0.39,,
+Average of other holes,134,6.536,5.598,0.591,-0.022,,
